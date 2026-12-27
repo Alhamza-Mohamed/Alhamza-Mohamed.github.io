@@ -372,10 +372,19 @@ footer {
 }
 
 .project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 22px;
+}
+
+.project-tech span {
+    background: var(--surface-light);
     color: var(--text-muted);
-    font-size: 0.85rem;
-    line-height: 1.8;
-    margin-bottom: 20px;
+    border: 1px solid var(--border);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.8rem;
 }
 
 .project-link {
@@ -510,8 +519,9 @@ footer a:hover {
 
 .project-image {
     width: 100%;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 16 / 10;
     object-fit: cover;
+    object-position: center top;
     border-radius: 8px;
     margin-bottom: 22px;
 }
