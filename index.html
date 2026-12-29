@@ -1,437 +1,207 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Alhamza Mohamed Elhady — Computer Engineer focused on AI Engineering, machine learning, LLM applications, and backend systems.">
-
-    <meta name="author" content="Alhamza Mohamed Elhady">
-
-    <title>Alhamza Mohamed Elhady | AI / ML Engineer</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Alhamza Mohamed Elhady | AI / ML Engineer</title>
+  <meta name="description" content="Alhamza Mohamed Elhady, Computer Engineer focused on AI engineering, machine learning, LLM applications and backend systems.">
+  <meta name="author" content="Alhamza Mohamed Elhady">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    (function () {
+      var t;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js" onerror="document.documentElement.classList.remove('js')"></script>
 </head>
-
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-home" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .7-1.5l7-6a2 2 0 0 1 2.6 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol><symbol id="i-work" viewBox="0 0 24 24"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect x="2" y="6" width="20" height="14" rx="2"/></symbol><symbol id="i-code" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5z"/><path d="m2 12 10 5 10-5"/><path d="m2 17 10 5 10-5"/></symbol><symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol><symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-9 5.7a2 2 0 0 1-2 0L2 7"/></symbol><symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><path d="M14 2v4a2 2 0 0 0 2 2h4M16 13H8M16 17H8"/></symbol><symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol><symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol><symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol></svg>
+  <a class="skip" href="#about">Skip to content</a>
+  <a class="mini" href="#top" tabindex="-1" aria-hidden="true"><img src="assets/images/profile.webp" width="32" height="32" alt=""><span>Alhamza</span></a>
 
-    <!-- Navigation -->
-    <header>
-        <nav>
-            <a href="#" class="logo">
-                Alhamza Mohamed Elhady<span>.</span>
-            </a>
+  <button type="button" id="theme" class="toggle" role="switch" aria-checked="false" aria-label="Dark theme">
+    <span class="night-sky"></span>
+    <span class="stars"><i style="left:12%;top:50%;--s:2px;--d:0.1s"></i><i style="left:20%;top:22%;--s:5px;--d:0.5s"></i><i style="left:22%;top:74%;--s:3px;--d:0.9s"></i><i style="left:34%;top:48%;--s:2px;--d:0.3s"></i><i style="left:42%;top:24%;--s:2px;--d:1.2s"></i><i style="left:46%;top:70%;--s:5px;--d:0.7s"></i><i style="left:53%;top:38%;--s:2px;--d:0.2s"></i></span>
+    <span class="clouds"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="knob"><span class="disc"><span class="moon"><i></i><i></i><i></i></span></span></span>
+  </button>
 
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+  <div id="page">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <main>
+    <header id="top" class="hero">
+      <div>
+        <h1 aria-label="Hi, I'm Alhamza"><span aria-hidden="true"><span class="w">Hi,</span> <span class="w">I'm</span> <span class="w">Alhamza</span></span></h1>
+        <p class="lead enter">Computer Engineer building AI agents, RAG systems and the backends behind them. Based in Giza, Egypt.</p>
+        <p class="actions enter">
+          <a class="btn solid" href="#contact">Get in touch</a>
+          <a class="btn" href="assets/documents/Alhamza-Mohamed-Elhady-CV.pdf" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg> View CV</a>
+        </p>
+      </div>
+      <img class="avatar" src="assets/images/profile.webp" width="288" height="288" fetchpriority="high" alt="Alhamza Mohamed Elhady">
     </header>
 
-    <main>
-
-        <!-- Hero Section -->
-        <section id="hero">
-
-            <div class="hero-content">
-
-                <p class="eyebrow">AI / ML Engineer</p>
-
-                <h1>
-                    Building practical
-                    <span>AI solutions</span>
-                    and backend systems.
-                </h1>
-
-                <p class="hero-description">
-                    I'm Alhamza Mohamed Elhady, a Computer Engineer focused on
-                    machine learning, LLM applications, RAG systems,
-                    and backend development.
-                </p>
-
-                <div class="hero-actions">
-
-                    <a href="#projects" class="btn primary-btn">
-                        Explore My Work
-                    </a>
-
-                    <a href="assets/documents/Alhamza-Mohamed-Elhady-CV.pdf"
-                    class="btn secondary-btn"
-                    target="_blank"
-                    rel="noopener noreferrer">
-                        View My CV
-                    </a>
-
-                    <a href="#contact" class="btn secondary-btn">
-                        Get in Touch
-                    </a>
-
-                </div>
-
-                <div class="social-links">
-                    <a href="https://github.com/Alhamza-Mohamed"
-                    target="_blank"
-                    rel="noopener noreferrer">
-                        GitHub
-                    </a>
-
-                    <a href="https://linkedin.com/in/Alhamza-Mohamed"
-                    target="_blank"
-                    rel="noopener noreferrer">
-                        LinkedIn
-                    </a>
-                </div>
-
-            </div>
-
-            <div class="hero-image">
-                <img
-                    src="assets/images/profile-photo.webp"
-                    alt="Alhamza Mohamed Elhady"
-                >
-            </div>
-
-        </section>
-        
-        <!-- About Section -->
-        <section id="about">
-            <p class="section-eyebrow">A LITTLE ABOUT ME</p>
-
-            <h2>Engineering practical solutions through technology.</h2>
-
-            <div class="about-content">
-                <div class="about-text">
-                    <p>
-                        I'm a Computer Engineer specializing in AI Engineering,
-                        Machine Learning, LLM applications, and Backend Systems.
-                    </p>
-
-                    <p>
-                        My experience includes developing AI-powered applications,
-                        building RAG systems and tool-calling agents, and contributing
-                        to backend platforms. I've also worked on enterprise ERP
-                        systems supporting more than 10,000 employees.
-                    </p>
-
-                    <p>
-                        I enjoy understanding how systems work under the hood,
-                        solving practical engineering problems, and continuously
-                        expanding my technical knowledge.
-                    </p>
-                </div>
-
-
-                <div class="detail-item">
-                    <span class="detail-label">Education</span>
-                    <h3>B.Sc. Computer Engineering</h3>
-                    <p>MSA University · 2019–2024</p>
-                    <p>Grade: Very Good</p>
-                    <p class="degree-honors">
-                        Validated by the University of Greenwich (UK)
-                        <strong>Second Class Honours (Upper Division)</strong>
-                    </p>
-                </div>
-
-
-                    <div class="detail-item">
-                        <span class="detail-label">Location</span>
-                        <h3>Giza, Egypt</h3>
-                        <p>Open to remote opportunities</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-
-        <!-- Projects Section -->
-        <section id="projects">
-            <p class="section-eyebrow">SELECTED WORK</p>
-
-            <h2>Projects I've built.</h2>
-
-            <p class="projects-intro">
-                A selection of projects exploring AI engineering, LLM applications,
-                natural language processing, retrieval systems, and machine learning.
-            </p>
-
-            <div class="projects-grid">
-
-                <!-- DigiTask Agent -->
-                <article class="project-card">
-                    <img
-                        src="assets/images/digitask-cover.jpeg"
-                        alt="DigiTask Agent project cover"
-                        class="project-image"
-                    >
-                    <div class="project-category">AI AGENTS · BACKEND</div>
-
-                    <h3>DigiTask Agent</h3>
-
-                    <p>
-                        A tool-calling AI agent built with LangChain and FastAPI,
-                        featuring multi-step tool execution, provider fallback,
-                        execution limits, and usage tracking.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>Python</span>
-                        <span>LangChain</span>
-                        <span>FastAPI</span>
-                        <span>Gemini</span>
-                        <span>Claude</span>
-                    </div>
-
-                    <a href="https://github.com/Alhamza-Mohamed/digitask-agent"
-                    target="_blank" rel="noopener noreferrer"
-                    class="project-link">
-                        View on GitHub →
-                    </a>
-                </article>
-
-                <!-- Local RAG API -->
-                <article class="project-card">
-                    <img
-                        src="assets/images/rag-cover.jpeg"
-                        alt="Local RAG API project cover"
-                        class="project-image"
-                    >
-                    <div class="project-category">LLMs · RAG</div>
-
-                    <h3>Local RAG API</h3>
-
-                    <p>
-                        A local Retrieval-Augmented Generation API using
-                        semantic search, sentence-based chunking, embeddings,
-                        and llama.cpp for context-aware generation.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>Python</span>
-                        <span>FastAPI</span>
-                        <span>llama.cpp</span>
-                        <span>Sentence Transformers</span>
-                    </div>
-
-                    <a href="https://github.com/Alhamza-Mohamed/rag-fastapi-llamacpp"
-                    target="_blank" rel="noopener noreferrer"
-                    class="project-link">
-                        View on GitHub →
-                    </a>
-                </article>
-
-                <!-- Naive Bayes Sentiment Classifier -->
-                <article class="project-card">
-                    <p class="project-category">NATURAL LANGUAGE PROCESSING</p>
-
-                    <h3>Naive Bayes Sentiment Classifier</h3>
-
-                    <p>
-                        A Multinomial Naive Bayes sentiment classifier implemented
-                        from scratch in Python, exploring the mathematical foundations
-                        of probabilistic text classification without relying on
-                        machine learning libraries.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>Python</span>
-                        <span>NLP</span>
-                        <span>Multinomial Naive Bayes</span>
-                        <span>Jupyter Notebook</span>
-                    </div>
-
-                    <a
-                        href="https://github.com/Alhamza-Mohamed/Naive-Bayes-Sentiment-Classifier"
-                        class="project-link"
-                        target="_blank"
-                        rel="noopener noreferrer">
-                        View on GitHub →
-                    </a>
-                </article>
-
-                <!-- Cellphone Price Prediction -->
-                <article class="project-card">
-                    <div class="project-category">MACHINE LEARNING · REGRESSION</div>
-
-                    <h3>Cellphone Price Prediction</h3>
-
-                    <p>
-                        Predicting mobile phone prices from hardware specifications,
-                        comparing Decision Tree, Random Forest, and XGBoost regressors.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>Python</span>
-                        <span>Scikit-learn</span>
-                        <span>XGBoost</span>
-                        <span>Pandas</span>
-                    </div>
-
-                    <a href="https://github.com/Alhamza-Mohamed/cellphone-price-prediction"
-                    target="_blank" rel="noopener noreferrer"
-                    class="project-link">
-                        View on GitHub →
-                    </a>
-                </article>
-
-                <!-- Stroke Prediction -->
-                <article class="project-card">
-                    <div class="project-category">MACHINE LEARNING · CLASSIFICATION</div>
-
-                    <h3>Stroke Prediction</h3>
-
-                    <p>
-                        Comparing five classification algorithms on an imbalanced
-                        healthcare dataset using preprocessing and SMOTE.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>Python</span>
-                        <span>Scikit-learn</span>
-                        <span>SMOTE</span>
-                        <span>XGBoost</span>
-                    </div>
-
-                    <a href="https://github.com/Alhamza-Mohamed/stroke-prediction"
-                    target="_blank" rel="noopener noreferrer"
-                    class="project-link">
-                        View on GitHub →
-                    </a>
-                </article>
-
-                <!-- Wine Quality Classification -->
-                <article class="project-card">
-                    <div class="project-category">MACHINE LEARNING · CLASSIFICATION</div>
-
-                    <h3>Wine Quality Classification</h3>
-
-                    <p>
-                        Multi-class wine quality prediction using physicochemical
-                        features, with outlier removal, scaling, and SMOTE.
-                    </p>
-
-                    <div class="project-tech">
-                        <span>Python</span>
-                        <span>Scikit-learn</span>
-                        <span>SMOTE</span>
-                        <span>Seaborn</span>
-                    </div>
-
-                    <a href="https://github.com/Alhamza-Mohamed/wine-quality-classification"
-                    target="_blank" rel="noopener noreferrer"
-                    class="project-link">
-                        View on GitHub →
-                    </a>
-                </article>
-
-
-            </div>
-        </section>
-
-
-        <!-- Experience Section -->
-        <section id="experience">
-            <p class="section-eyebrow">MY EXPERIENCE</p>
-            <h2>Where I've worked.</h2>
-
-            <div class="experience-list">
-
-                <article class="experience-item">
-                    <div class="experience-date">
-                        Apr 2026 – Jul 2026
-                    </div>
-
-                    <div class="experience-content">
-                        <h3>Technical Assistant – AI/ML & Backend Systems</h3>
-                        <h4>Temessek Research & Publishing</h4>
-
-                        <p>
-                            Contributed to an Arabic-first AI librarian platform
-                            focused on classical Islamic and Arabic texts.
-                            Worked with Next.js, TypeScript, and Git-based
-                            Markdown workflows.
-                        </p>
-
-                        <div class="experience-tech">
-                            Next.js · TypeScript · AI Applications · Git
-                        </div>
-                    </div>
-                </article>
-
-                <article class="experience-item">
-                    <div class="experience-date">
-                        Dec 2024 – Dec 2025
-                    </div>
-
-                    <div class="experience-content">
-                        <h3>Software Engineer – ERP & Backend Systems</h3>
-                        <h4>Watanya Company for Roads</h4>
-
-                        <p>
-                            Developed and maintained enterprise software systems
-                            supporting more than 10,000 employees and national toll
-                            operations. Worked across ERP modules including payroll,
-                            HR, reporting, inventory, and CRM, with a focus on
-                            system reliability, scalability, and operational needs.
-                        </p>
-
-                        <div class="experience-tech">
-                            Software Engineering · ERP · Backend Systems · SQL ·
-                            Enterprise Applications
-                        </div>
-                    </div>
-                </article>
-
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact">
-            <p class="section-eyebrow">GET IN TOUCH</p>
-            <h2>Let's work together.</h2>
-
-            <p class="contact-intro">
-                I'm currently open to onsite positions in Cairo and Giza,
-                as well as  remote opportunities and freelance projects.
-                I'm particularly interested in AI engineering, machine
-                learning, and backend development.
-                If you have an interesting opportunity or project,
-                feel free to reach out.
-            </p>
-
-            <a href="mailto:alhamza.mohamed64@gmail.com" class="contact-email">
-                alhamza.mohamed64@gmail.com
-            </a>
-
-            <div class="contact-links">
-                <a href="https://github.com/Alhamza-Mohamed" target="_blank" rel="noopener noreferrer">
-                    GitHub
-                </a>
-
-                <a href="https://linkedin.com/in/Alhamza-Mohamed" target="_blank" rel="noopener noreferrer">
-                    LinkedIn
-                </a>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 Alhamza Mohamed Elhady. All rights reserved.</p>
-
-        <a href="https://github.com/Alhamza-Mohamed"
-        target="_blank"
-        rel="noopener noreferrer">
-            GitHub
-        </a>
-    </footer>
-
-    <script src="script.js"></script>
-
+    <section id="about">
+      <h2 data-reveal>About</h2>
+      <p data-reveal>I'm a Computer Engineer specializing in AI Engineering, machine learning, LLM applications and backend systems. I have built <a href="#projects">RAG systems and tool-calling agents</a>, contributed to backend platforms, and worked on <a href="#work">ERP systems supporting more than 10,000 employees</a>. I enjoy understanding how systems work under the hood and solving practical engineering problems.</p>
+    </section>
+
+    <section id="work">
+      <h2 data-reveal>Work Experience</h2>
+      <ul class="rows">
+        <li class="row open" data-reveal>
+          <h3><button type="button" class="row-head" aria-expanded="true" aria-controls="job0">
+            <span class="mono" aria-hidden="true">T</span>
+            <span class="who"><span class="co">Temessek Research &amp; Publishing <svg class="i" aria-hidden="true"><use href="#i-chev"/></svg></span><span class="role">Technical Assistant, AI/ML and Backend Systems</span></span>
+            <span class="when">Apr 2026 to Jul 2026</span>
+          </button></h3>
+          <div class="fold" id="job0"><div><ul><li>Contributed to an Arabic-first AI librarian platform for classical Islamic and Arabic texts.</li><li>Built backend features with Next.js and TypeScript, including multi-book support, routing and validation.</li><li>Worked with Git-based Markdown workflows for generated and reviewed content.</li></ul></div></div>
+        </li>
+        <li class="row" data-reveal>
+          <h3><button type="button" class="row-head" aria-expanded="false" aria-controls="job1">
+            <span class="mono" aria-hidden="true">W</span>
+            <span class="who"><span class="co">Watanya Company for Roads <svg class="i" aria-hidden="true"><use href="#i-chev"/></svg></span><span class="role">Software Engineer, ERP and Backend Systems</span></span>
+            <span class="when">Dec 2024 to Dec 2025</span>
+          </button></h3>
+          <div class="fold" id="job1"><div><ul><li>Developed and maintained enterprise software supporting more than 10,000 employees.</li><li>Worked across ERP modules including payroll, HR, reporting, inventory and CRM.</li><li>Supported the backend systems behind national toll operations.</li></ul></div></div>
+        </li>
+        <li class="row" data-reveal>
+          <h3><button type="button" class="row-head" aria-expanded="false" aria-controls="job2">
+            <span class="mono" aria-hidden="true">C</span>
+            <span class="who"><span class="co">Comec Software <svg class="i" aria-hidden="true"><use href="#i-chev"/></svg></span><span class="role">Backend Desktop Developer Intern</span></span>
+            <span class="when">Jul 2021 to Aug 2021</span>
+          </button></h3>
+          <div class="fold" id="job2"><div><ul><li>Built C# desktop applications connected to SQL Server using Visual Studio.</li></ul></div></div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2 data-reveal>Education</h2>
+      <ul class="rows">
+        <li class="row" data-reveal>
+          <h3><button type="button" class="row-head" aria-expanded="false" aria-controls="edu0">
+            <span class="mono" aria-hidden="true">M</span>
+            <span class="who"><span class="co">MSA University <svg class="i" aria-hidden="true"><use href="#i-chev"/></svg></span><span class="role">B.Sc. Computer Engineering</span></span>
+            <span class="when">2019 to 2024</span>
+          </button></h3>
+          <div class="fold" id="edu0"><div><ul><li>Grade: Very Good.</li><li>Validated by the University of Greenwich (UK), Second Class Honours (Upper Division).</li></ul></div></div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <div class="bar" data-reveal>
+        <h2>Projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <span class="pill" aria-hidden="true"></span>
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="llm" aria-pressed="false">LLM apps</button>
+          <button type="button" data-filter="nlp" aria-pressed="false">NLP</button>
+          <button type="button" data-filter="ml" aria-pressed="false">Machine learning</button>
+        </div>
+      </div>
+      <p class="using" role="status" hidden></p>
+      <ul class="grid">
+        <li class="project" data-cat="llm" data-tech="Python|LangChain|FastAPI|Gemini|Claude" data-reveal>
+          <h3><button type="button" class="peek" aria-haspopup="dialog">DigiTask Agent</button></h3>
+          <p class="desc">A tool-calling AI agent with multi-step tool execution, provider fallback, execution limits and usage tracking.</p>
+          <p class="tech">Python, LangChain, FastAPI, Gemini, Claude</p>
+          <ul class="more" hidden><li>Built for a correspondence management system.</li><li>Runs tools across several steps before answering.</li><li>Falls back between Claude and Gemini when a provider fails.</li><li>Keeps every run inside time and token budgets.</li></ul>
+          <a class="repo" href="https://github.com/Alhamza-Mohamed/digitask-agent" target="_blank" rel="noopener noreferrer" aria-label="DigiTask Agent on GitHub">GitHub <svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </li>
+        <li class="project" data-cat="llm" data-tech="Python|FastAPI|llama.cpp|Sentence Transformers" data-reveal>
+          <h3><button type="button" class="peek" aria-haspopup="dialog">Local RAG API</button></h3>
+          <p class="desc">A local retrieval API using semantic search, sentence-based chunking, embeddings and llama.cpp for context-aware answers.</p>
+          <p class="tech">Python, FastAPI, llama.cpp, Sentence Transformers</p>
+          <ul class="more" hidden><li>Splits documents by sentence and embeds each chunk.</li><li>Searches an in-memory vector store and filters weak matches.</li><li>Answers with a local model and names its sources.</li></ul>
+          <a class="repo" href="https://github.com/Alhamza-Mohamed/rag-fastapi-llamacpp" target="_blank" rel="noopener noreferrer" aria-label="Local RAG API on GitHub">GitHub <svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </li>
+        <li class="project" data-cat="nlp" data-tech="Python|NLP|Jupyter" data-reveal>
+          <h3><button type="button" class="peek" aria-haspopup="dialog">Naive Bayes Sentiment Classifier</button></h3>
+          <p class="desc">A Multinomial Naive Bayes classifier written from scratch in Python, without machine learning libraries.</p>
+          <p class="tech">Python, NLP, Jupyter</p>
+          <ul class="more" hidden><li>Covers preprocessing, training and evaluation end to end.</li><li>Uses Laplace smoothing for words it has not seen.</li><li>Scores with log probabilities.</li></ul>
+          <a class="repo" href="https://github.com/Alhamza-Mohamed/Naive-Bayes-Sentiment-Classifier" target="_blank" rel="noopener noreferrer" aria-label="Naive Bayes Sentiment Classifier on GitHub">GitHub <svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </li>
+        <li class="project" data-cat="ml" data-tech="Python|scikit-learn|XGBoost|pandas" data-reveal>
+          <h3><button type="button" class="peek" aria-haspopup="dialog">Cellphone Price Prediction</button></h3>
+          <p class="desc">Predicts phone prices from hardware specifications, comparing Decision Tree, Random Forest and XGBoost regressors.</p>
+          <p class="tech">Python, scikit-learn, XGBoost, pandas</p>
+          <ul class="more" hidden><li>Trained and compared on a dataset of 161 phones.</li><li>XGBoost reached a test R² of 0.99.</li></ul>
+          <a class="repo" href="https://github.com/Alhamza-Mohamed/cellphone-price-prediction" target="_blank" rel="noopener noreferrer" aria-label="Cellphone Price Prediction on GitHub">GitHub <svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </li>
+        <li class="project" data-cat="ml" data-tech="Python|scikit-learn|SMOTE|XGBoost" data-reveal>
+          <h3><button type="button" class="peek" aria-haspopup="dialog">Stroke Prediction</button></h3>
+          <p class="desc">Compares five classification algorithms on an imbalanced healthcare dataset using preprocessing and SMOTE.</p>
+          <p class="tech">Python, scikit-learn, SMOTE, XGBoost</p>
+          <ul class="more" hidden><li>Balances the training data with SMOTE.</li><li>Logistic regression reached 78% recall at 13% precision.</li></ul>
+          <a class="repo" href="https://github.com/Alhamza-Mohamed/stroke-prediction" target="_blank" rel="noopener noreferrer" aria-label="Stroke Prediction on GitHub">GitHub <svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </li>
+        <li class="project" data-cat="ml" data-tech="Python|scikit-learn|SMOTE|Seaborn" data-reveal>
+          <h3><button type="button" class="peek" aria-haspopup="dialog">Wine Quality Classification</button></h3>
+          <p class="desc">Multi-class wine quality prediction from physicochemical features, with outlier removal, scaling and SMOTE.</p>
+          <p class="tech">Python, scikit-learn, SMOTE, Seaborn</p>
+          <ul class="more" hidden><li>Removes outliers and scales the features first.</li><li>Balances the quality classes with SMOTE.</li></ul>
+          <a class="repo" href="https://github.com/Alhamza-Mohamed/wine-quality-classification" target="_blank" rel="noopener noreferrer" aria-label="Wine Quality Classification on GitHub">GitHub <svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2 data-reveal>Skills</h2>
+      <p class="hint" data-reveal>Numbered skills show the projects that use them.</p>
+      <dl>
+        <div class="skill-row" data-reveal><dt>LLMs and NLP</dt><dd><button type="button" class="tag live" data-skill="LangChain" title="Show projects using LangChain">LangChain<sup>1</sup></button><button type="button" class="tag live" data-skill="llama.cpp" title="Show projects using llama.cpp">llama.cpp<sup>1</sup></button><button type="button" class="tag live" data-skill="Sentence Transformers" title="Show projects using Sentence Transformers">Sentence Transformers<sup>1</sup></button><span class="tag">Hugging Face</span><span class="tag">spaCy</span><span class="tag">NLTK</span></dd></div>
+        <div class="skill-row" data-reveal><dt>Machine learning</dt><dd><button type="button" class="tag live" data-skill="scikit-learn" title="Show projects using scikit-learn">scikit-learn<sup>3</sup></button><button type="button" class="tag live" data-skill="XGBoost" title="Show projects using XGBoost">XGBoost<sup>2</sup></button><span class="tag">TensorFlow</span><span class="tag">Keras</span></dd></div>
+        <div class="skill-row" data-reveal><dt>Languages</dt><dd><button type="button" class="tag live" data-skill="Python" title="Show projects using Python">Python<sup>6</sup></button><span class="tag">TypeScript</span><span class="tag">C#</span><span class="tag">C++</span><span class="tag">SQL</span></dd></div>
+        <div class="skill-row" data-reveal><dt>Backend</dt><dd><button type="button" class="tag live" data-skill="FastAPI" title="Show projects using FastAPI">FastAPI<sup>2</sup></button><span class="tag">Next.js</span><span class="tag">.NET EF Core</span><span class="tag">Docker</span><span class="tag">Git</span></dd></div>
+        <div class="skill-row" data-reveal><dt>Data</dt><dd><button type="button" class="tag live" data-skill="pandas" title="Show projects using pandas">pandas<sup>1</sup></button><span class="tag">NumPy</span><span class="tag">matplotlib</span><span class="tag">SQL Server</span><span class="tag">MySQL</span></dd></div>
+      </dl>
+    </section>
+
+    <section id="contact">
+      <h2 data-reveal>Get in touch</h2>
+      <p data-reveal>I am open to onsite positions in Cairo and Giza, remote opportunities and freelance projects, mainly in AI engineering, machine learning and backend development.</p>
+      <div class="mailbox" data-reveal>
+        <a href="mailto:alhamza.mohamed64@gmail.com">alhamza.mohamed64@gmail.com</a>
+        <button type="button" id="copy" data-email="alhamza.mohamed64@gmail.com" aria-label="Copy email address"><span class="swap"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span><span class="lbl" aria-live="polite">Copy</span></button>
+      </div>
+      <div class="reach" data-reveal>
+        <ul>
+          <li><a href="https://linkedin.com/in/Alhamza-Mohamed" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg>Alhamza-Mohamed</a></li>
+          <li><a href="https://github.com/Alhamza-Mohamed" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg>Alhamza-Mohamed</a></li>
+          <li><a href="assets/documents/Alhamza-Mohamed-Elhady-CV.pdf" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg>View CV</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>© 2026 Alhamza Mohamed Elhady</footer>
+  </main>
+  </div>
+
+  <nav class="dock" aria-label="Main">
+    <a class="dock-i " href="#top" aria-label="Home" ><svg class="i" aria-hidden="true"><use href="#i-home"/></svg><span class="tip" aria-hidden="true">Home</span></a><a class="dock-i " href="#work" aria-label="Work" ><svg class="i" aria-hidden="true"><use href="#i-work"/></svg><span class="tip" aria-hidden="true">Work</span></a><a class="dock-i " href="#projects" aria-label="Projects" ><svg class="i" aria-hidden="true"><use href="#i-code"/></svg><span class="tip" aria-hidden="true">Projects</span></a><a class="dock-i " href="#skills" aria-label="Skills" ><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg><span class="tip" aria-hidden="true">Skills</span></a>
+    <span class="sep"></span>
+    <a class="dock-i " href="https://github.com/Alhamza-Mohamed" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg><span class="tip" aria-hidden="true">GitHub</span></a><a class="dock-i " href="https://linkedin.com/in/Alhamza-Mohamed" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg><span class="tip" aria-hidden="true">LinkedIn</span></a><a class="dock-i " href="mailto:alhamza.mohamed64@gmail.com" aria-label="Email" ><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span class="tip" aria-hidden="true">Email</span></a>
+  </nav>
+
+  <dialog id="sheet" aria-labelledby="sheet-title">
+    <div class="grab" aria-hidden="true"></div>
+    <div class="sheet-top">
+      <span class="count" aria-live="polite"></span>
+      <button type="button" data-go="-1" aria-label="Previous project"><svg class="i" aria-hidden="true"><use href="#i-left"/></svg></button>
+      <button type="button" data-go="1" aria-label="Next project"><svg class="i" aria-hidden="true"><use href="#i-right"/></svg></button>
+      <button type="button" class="shut" aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="sheet-body"></div>
+  </dialog>
 </body>
 </html>
